@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="iwhTT}p/QlS,]egQ|!wt" x="0" y="0"><statement name="HANDLER"><block type="device_print_message" id="?Y-aQ8Z4KEMg6Jyy|H4B"><value name="text"><shadow type="text" id="(_)zGq4}2L1RrExQ]UZb"><field name="TEXT">Micheal</field></shadow></value></block></statement></block><block type="device_button_event" id=":eqiwh5#nx$ak8pAZVyi" x="-9" y="170"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="B(khJ^*gOO0GzNd+yVhT"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        # . . . #
+        `</field><next><block type="device_show_leds" id="0f:KVb,Q~zpUvO5NF:0["><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # # # # # 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="!]q${s7EL)RFEd0JA6R!"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="music_playable_play" id="18([E|9x)Ef=]n)GV{Fv"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_tone_playable" id="cQs17rXlh.`^n(=r3(2S" disabled-reasons="pxt_automatic_disabled"><value name="note"><shadow type="device_note" id="pAPXc+c]X.NF*XD0VW?i" disabled-reasons="pxt_automatic_disabled"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="Cc]9CL4WJMaC{a4-(cZi" disabled-reasons="pxt_automatic_disabled"><field name="fraction">BeatFraction.Whole</field></shadow></value></shadow><block type="music_tone_playable" id="N0zqpF:WQNi-d,V2;kCa"><value name="note"><shadow type="device_note" id="+-a[-mQiggYn*7{ulAih"><field name="name">330</field></shadow></value><value name="duration"><shadow type="device_beat" id="r*ziA,SqV4ny9ANqAeD`"><field name="fraction">BeatFraction.Whole</field></shadow></value></block></value></block></next></block></next></block></next></block></statement></block></xml>
